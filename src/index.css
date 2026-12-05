@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Warm Studio Paper — Default Light Theme */
+  --bg-primary: #F7F4EE;
+  --bg-header: #FFFDF9;
+  --bg-panel: #FFFFFF;
+  --bg-panel-elevated: #F1EBE0;
+  --bg-surface: #EFEAE0;
+  --bg-canvas: #F3EEE4;
+  --bg-hover: #EDE6DA;
+  --bg-selected: rgba(88, 41, 232, 0.10);
+  --bg-modal: #FFFDF9;
+  --bg-backdrop: rgba(27, 19, 43, 0.48);
+
+  --brand-purple: #5829E8;
+  --brand-purple-hover: #4A1FD1;
+  --brand-purple-soft: rgba(88, 41, 232, 0.12);
+  --brand-gold: #E58A00;
+  --brand-gold-hover: #CF7B00;
+  --brand-gold-ink: #1B132B;
+  --brand-gold-text: #B86200;
+
+  --text-primary: #1B132B;
+  --text-secondary: #53466B;
+  --text-muted: #76698F;
+  --text-on-purple: #FFFFFF;
+
+  --rhyme-a: #C25E00;
+  --rhyme-b: #1D64D8;
+  --danger: #D93848;
+  --danger-bg: rgba(217, 56, 72, 0.10);
+  --danger-ink: #FFFFFF;
+  --success: #158052;
+  --success-bg: rgba(21, 128, 82, 0.12);
+
+  --border-subtle: rgba(45, 27, 78, 0.12);
+  --border-strong: rgba(45, 27, 78, 0.24);
+  --scrollbar-track: #EFEAE0;
+  --scrollbar-thumb: rgba(45, 27, 78, 0.22);
+  --scrollbar-thumb-hover: rgba(45, 27, 78, 0.38);
+}
+
+.dark {
+  /* Midnight Studio — Dark Theme */
+  --bg-primary: #0A0616;
+  --bg-header: #140B26;
+  --bg-panel: #140B26;
+  --bg-panel-elevated: #24153F;
+  --bg-surface: #0A0616;
+  --bg-canvas: #170E2C;
+  --bg-hover: #1E1236;
+  --bg-selected: rgba(88, 41, 232, 0.22);
+  --bg-modal: #1A1030;
+  --bg-backdrop: rgba(0, 0, 0, 0.72);
+
+  --brand-purple: #5829E8;
+  --brand-purple-hover: #693CF2;
+  --brand-purple-soft: rgba(88, 41, 232, 0.25);
+  --brand-gold: #FFA500;
+  --brand-gold-hover: #FFB733;
+  --brand-gold-ink: #0A0616;
+  --brand-gold-text: #FFA500;
+
+  --text-primary: #F5F3FF;
+  --text-secondary: #C9B9ED;
+  --text-muted: #9381BE;
+  --text-on-purple: #F5F3FF;
+
+  --rhyme-a: #FF9F24;
+  --rhyme-b: #58A5FF;
+  --danger: #F26472;
+  --danger-bg: rgba(242, 100, 114, 0.15);
+  --danger-ink: #0A0616;
+  --success: #62D6A0;
+  --success-bg: rgba(98, 214, 160, 0.16);
+
+  --border-subtle: rgba(201, 185, 237, 0.14);
+  --border-strong: rgba(201, 185, 237, 0.28);
+  --scrollbar-track: rgba(10, 6, 22, 0.5);
+  --scrollbar-thumb: rgba(201, 185, 237, 0.22);
+  --scrollbar-thumb-hover: rgba(201, 185, 237, 0.38);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: "Be Vietnam Pro", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Plus Jakarta Sans", "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  a:focus-visible {
+    outline: 2px solid var(--brand-gold);
+    outline-offset: 2px;
+  }
+}
+
+/* Clean desktop studio scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* Range slider styling for Studio controls */
+input[type="range"] {
+  accent-color: var(--brand-gold);
+}

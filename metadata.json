@@ -1,0 +1,6 @@
+{
+  "name": "Reo Vần",
+  "description": "Công cụ luyện freestyle rap cá nhân ngoại tuyến — beat nguyên bản, lưới nhịp 5×4, bóng chỉ nhịp đồng bộ Audio Clock và gợi ý gieo vần song ngữ Việt/Anh.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

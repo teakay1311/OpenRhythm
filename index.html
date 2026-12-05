@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <link rel="icon" type="image/png" href="/src/assets/app-icon.png" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reo Vần — Luyện Freestyle Rap Ngoại Tuyến</title>
+    <meta
+      name="description"
+      content="Công cụ luyện freestyle rap cá nhân ngoại tuyến — beat nguyên bản, lưới nhịp 5×4, bóng chỉ nhịp đồng bộ Audio Clock và gợi ý gieo vần song ngữ Việt/Anh."
+    />
+    <meta property="og:title" content="Reo Vần — Luyện Freestyle Rap Ngoại Tuyến" />
+    <meta
+      property="og:description"
+      content="Công cụ luyện freestyle rap cá nhân ngoại tuyến — beat nguyên bản, lưới nhịp 5×4, bóng chỉ nhịp đồng bộ Audio Clock và gợi ý gieo vần song ngữ Việt/Anh."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('reovan_settings_v4');
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.theme === 'dark') {
+              document.documentElement.classList.add('dark');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[var(--bg-primary)] text-[var(--text-primary)] antialiased selection:bg-[#5829E8]/30">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
